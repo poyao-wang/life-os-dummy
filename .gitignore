@@ -1,3 +1,6 @@
+# OS
+.DS_Store
+
 # 二進位不進 git（模擬 life-os 慣例，原檔走 iCloud 同步）
 *.pdf
 *.zip
